@@ -48,6 +48,7 @@
 
 #### **Hardware Development / Embedded Systems** 
 ![Quartus](https://img.shields.io/badge/Quartus-0071C5?style=for-the-badge&logo=intel&logoColor=white)
+![Multisim](https://img.shields.io/badge/Multisim-D81B60?style=for-the-badge&logo=multisim&logoColor=white)
 ![Arduino](https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 #### **Frameworks / Libraries**
